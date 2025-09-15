@@ -1,5 +1,6 @@
 {
-  "name": "mkstack",
+  "name": "zaptunes",
+  "description": "A modern music streaming application built with React, TailwindCSS, and WavLake API.",
   "private": true,
   "version": "0.0.0",
   "type": "module",

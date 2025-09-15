@@ -31,7 +31,7 @@ interface Playlist {
 
 const Index = () => {
   useSeoMeta({
-    title: 'WavLake Player - Modern Music Streaming',
+    title: 'ZapTunes - Modern Music Streaming',
     description: 'A modern music player built with React and Nostr, featuring WavLake integration.',
   });
 
@@ -215,8 +215,8 @@ const Index = () => {
         {/* Header */}
         <div className="flex items-center justify-between mb-8">
           <div>
-            <h1 className="text-4xl font-bold mb-2">WavLake Player</h1>
-            <p className="text-gray-400">Discover and play amazing music</p>
+            <h1 className="text-4xl font-bold mb-2">ZapTunes</h1>
+            <p className="text-gray-400">Discover and play amazing music with Lightning zaps</p>
             <a
               href="https://soapbox.pub/mkstack"
               target="_blank"
